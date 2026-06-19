@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "ESI-HH: Exact-Schedule-Informed Expert Hybrid Heuristic for Priority-Weighted Clinical Laboratory Scheduling"
+authors:
+  - family-names: "İşli"
+    given-names: "Devrim"
+    orcid: "https://orcid.org/0009-0005-5287-9584"
+  - family-names: "Taşer"
+    given-names: "Murat"
+    orcid: "https://orcid.org/0000-0001-6871-4171"
+  - family-names: "Arslan"
+    given-names: "Fatih"
+    orcid: "https://orcid.org/0009-0003-8101-7604"
+version: "1.0.0"
+date-released: "2026-06-19"
+keywords:
+  - clinical laboratory scheduling
+  - expert systems
+  - interpretable dispatching
+  - priority-weighted tardiness
+  - CP-SAT
+  - hyper-heuristics

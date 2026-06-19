@@ -1,0 +1,5 @@
+A software license should be selected before public release.
+
+Suggested options for an academic code repository are MIT, BSD-3-Clause, or Apache-2.0, subject to institutional approval.
+
+Until a license is added, the default copyright restrictions apply.

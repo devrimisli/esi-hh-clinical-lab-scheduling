@@ -1,0 +1,11 @@
+name: esi-hh
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - openpyxl
+  - pyarrow
+  - ortools
+  - pip
